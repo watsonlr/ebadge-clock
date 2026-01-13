@@ -1,0 +1,27 @@
+menu "WiFi Clock Configuration"
+
+    config WIFI_SSID
+        string "WiFi SSID"
+        default "myssid"
+        help
+            SSID (network name) to connect to.
+
+    config WIFI_PASSWORD
+        string "WiFi Password"
+        default "mypassword"
+        help
+            WiFi password (WPA or WPA2).
+
+    config SNTP_SERVER
+        string "SNTP Server"
+        default "pool.ntp.org"
+        help
+            SNTP server hostname to sync time from.
+
+    config TIMEZONE
+        string "Timezone"
+        default "MST7MDT,M3.2.0,M11.1.0"
+        help
+            POSIX timezone string (e.g., "MST7MDT,M3.2.0,M11.1.0" for Mountain Time).
+
+endmenu
